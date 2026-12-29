@@ -1,0 +1,7 @@
+# Photos pulled by scripts/fetch-photos.mjs — regenerate rather than commit if you prefer
+# assets/img/*.jpg
+
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
